@@ -42,8 +42,15 @@ function App() {
         <div className="meal-result">
           <div className="row">
             <div className="left-column">
-              <h3>{meal.name}</h3>
               <img src={meal.image} alt={meal.name} style={{ width: '250px' }} />
+              <p><strong>Category:</strong> {meal.category}</p>
+              <p><strong>Area:</strong> {meal.area}</p>
+              <h5><strong>Ingredients:</strong></h5>
+              <ul>
+                {meal.ingredients.map((ingredient, index) => (
+                    <li key={index}>{ingredient}</li>
+                  ))}
+              </ul>
               <p>{meal.instructions}</p>
             </div>
             <div className="right-column">
