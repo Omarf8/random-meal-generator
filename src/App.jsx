@@ -24,7 +24,7 @@ function App() {
       category: mealData.strCategory,
       area: mealData.strArea,
       image: mealData.strMealThumb,
-      instructions: mealData.strInsructions,
+      instructions: mealData.strInstructions,
       ingredients: ingredients,
       video: mealData.strSource
     };
@@ -42,9 +42,9 @@ function App() {
         <div className="meal-result">
           <div className="row">
             <div className="left-column">
-              {/* <h3>{meal.name}</h3>
+              <h3>{meal.name}</h3>
               <img src={meal.image} alt={meal.name} style={{ width: '250px' }} />
-              <p>{meal.instructions}</p> */}
+              <p>{meal.instructions}</p>
             </div>
             <div className="right-column">
 
