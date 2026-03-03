@@ -4,11 +4,29 @@ import './App.css'
 function App() {
   const [meal, setMeal] = useState(null);
 
-  const getMeal = () => {
+  const getMeal = async () => {
+    const response = await fetch("https://www.themealdb.com/api/json/v1/1/random.php")
+    const data = await response.json()
+    const mealData = data.meals[0]
+
+    let ingredients = []
+    for(let i = 1; i <= 20; i++) {
+      let ingredient = mealData[`strIngredient${i}`]
+      let measure = mealData[`strMeasure${i}`]
+
+      if(ingredient && ingredient.trim() !== "") {
+        ingredients.push(`${ingredient} - ${measure}`)
+      }
+    }
+
     const newMeal = {
-      name: "Tacos",
-      image: "https://www.themealdb.com/images/media/meals/uvuyxu1503067369.jpg",
-      instructions: "Put stuff in a shell and eat it."
+      name: mealData.strMeal,
+      category: mealData.strCategory,
+      area: mealData.strArea,
+      image: mealData.strMealThumb,
+      instructions: mealData.strInsructions,
+      ingredients: ingredients,
+      video: mealData.strSource
     };
     
     setMeal(newMeal);
@@ -33,7 +51,7 @@ function App() {
             </div>
           </div>
           <div className="row">
-            
+
           </div>
         </div>
       )}
