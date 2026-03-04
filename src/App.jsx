@@ -51,10 +51,10 @@ function App() {
                     <li key={index}>{ingredient}</li>
                   ))}
               </ul>
-              <p>{meal.instructions}</p>
             </div>
             <div className="right-column">
-
+              <h4>{meal.name}</h4>``
+              <p>{meal.instructions}</p>
             </div>
           </div>
           <div className="row">
