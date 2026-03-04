@@ -23,7 +23,7 @@ body {
 }
 
 button {
-  margin-bottom: 20px; 
+  margin-bottom: 10px; 
   border-radius: 8px;
   border: 1px solid transparent;
   padding: 0.6em 1.2em;
@@ -54,9 +54,18 @@ button:focus-visible {
   }
 }
 
+img {
+  height: 300px;
+  width: auto;
+}
+
 #container {
   margin: 0 auto;
-  text-align: center;
+  display: flex;
+  width: 80%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 h2 {
@@ -64,7 +73,29 @@ h2 {
   margin: 0;
 }
 
-h4 {
+h5 {
   font-size: 1.5rem;
-  margin: 0.5rem
+  margin: 10px 0px;
+}
+
+p {
+  margin: 0px 0px 5px;
+}
+
+ul {
+  padding: 0;
+}
+
+.left-column, .right-column {
+  box-sizing: border-box;
+  float: left;
+}
+
+.left-column {
+  width: 40%;
+}
+
+.right-column {
+  margin-left: 4%;
+  width: 56%;
 }

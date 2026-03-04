@@ -35,7 +35,7 @@ function App() {
   return (
     <div id="container">
       <h2>Food Time!</h2>
-      <h4>Click the button below to generate a random meal to eat!</h4>
+      <h5>Click the button below to generate a random meal to eat!</h5>
       <button onClick={getMeal}>🍔 Meal 🍕</button>
 
       {meal && (
@@ -53,7 +53,7 @@ function App() {
               </ul>
             </div>
             <div className="right-column">
-              <h4>{meal.name}</h4>``
+              <h5>{meal.name}</h5>
               <p>{meal.instructions}</p>
             </div>
           </div>
