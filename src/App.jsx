@@ -42,7 +42,7 @@ function App() {
         <div className="meal-result">
           <div className="row">
             <div className="left-column">
-              <img src={meal.image} alt={meal.name} style={{ width: '250px' }} />
+              <img src={meal.image} alt={meal.name}/>
               <p><strong>Category:</strong> {meal.category}</p>
               <p><strong>Area:</strong> {meal.area}</p>
               <h5><strong>Ingredients:</strong></h5>
@@ -58,7 +58,7 @@ function App() {
             </div>
           </div>
           <div className="row">
-
+            <h5>Video Recipe</h5>
           </div>
         </div>
       )}
