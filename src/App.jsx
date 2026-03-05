@@ -26,7 +26,8 @@ function App() {
       image: mealData.strMealThumb,
       instructions: mealData.strInstructions,
       ingredients: ingredients,
-      video: mealData.strSource
+      source: mealData.strSource,
+      video: mealData.strYoutube
     };
     
     setMeal(newMeal);
@@ -55,6 +56,7 @@ function App() {
             <div className="right-column">
               <h5>{meal.name}</h5>
               <p>{meal.instructions}</p>
+              <h4>Source found <a href={meal.source} target="_blank" rel="noopener noreferrer">HERE</a></h4>
             </div>
           </div>
           <div className="row">
