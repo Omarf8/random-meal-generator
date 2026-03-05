@@ -19,6 +19,8 @@ function App() {
       }
     }
 
+    const videoId = mealData.strYoutube?.split("v=")[1]
+
     const newMeal = {
       name: mealData.strMeal,
       category: mealData.strCategory,
@@ -27,7 +29,7 @@ function App() {
       instructions: mealData.strInstructions,
       ingredients: ingredients,
       source: mealData.strSource,
-      video: mealData.strYoutube
+      videoId: videoId
     };
     
     setMeal(newMeal);
@@ -59,9 +61,14 @@ function App() {
               <h4>Source found <a href={meal.source} target="_blank" rel="noopener noreferrer">HERE</a></h4>
             </div>
           </div>
-          <div className="row">
-            <h5>Video Recipe</h5>
-          </div>
+          {meal.videoId && (
+            <div className="video-row">
+              <h5>Video Recipe</h5>
+              <div className="video-wrapper">
+                <iframe src={`https://www.youtube.com/embed/${meal.videoId}`}/>
+              </div>
+            </div>
+          )}
         </div>
       )}
     </div>
